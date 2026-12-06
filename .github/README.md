@@ -1,4 +1,4 @@
-# Mods
+# More Max Memes
 
 In this repository I have updated and contineued some mods made by Ken000x-Mods/tree/More-Max-Memes
 to be precise, More Max Memes<br>
