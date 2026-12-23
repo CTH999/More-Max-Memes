@@ -1,1 +1,2 @@
 this is a folder in which stuff can be added, and said stuff won't be included in commits. That way, things can be transfered between branches with ease
+this specific file is so the folder exists. by tracking the file, it remains even after the folder is ignored. but new additions aren't tracked.
