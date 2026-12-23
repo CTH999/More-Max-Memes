@@ -1,4 +1,5 @@
-# More Max Memes
+# Mods
 
-In this repository I have updated and contineued More Max Memes by Ken000x<br>
-<a href=https://github.com/CTH999/Ken000x-Mods/tree/More-Max-Memes>More Max Memes</a><br>This is (should be) the original mod, before the majority of my porting and bug fixing/ adding
+In this repository I have updated and contineued some mods made by Ken000x-Mods/tree/More-Max-Memes
+to be precise, More Max Memes<br>
+<a href=https://github.com/CTH999/Ken000x-Mods/tree/More-Max-Memes>More Max Memes</a><br>
