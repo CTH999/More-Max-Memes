@@ -1,3 +1,3 @@
-this is a folder in which stuff can be added, and said stuff won't be included in commits. That way, things can be transfered between branches with ease
+anything put into the .transfer folder won't get tracked. Then, you can swap to another branch, and the transfered stuff moves without causing any incompatibilities
 
-this specific file is so the folder exists.
+This single file is tracked. it was made before the .gitignore ignored the folder, that way the .transfer folder must always form
