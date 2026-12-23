@@ -1,1 +1,1 @@
-this is a folder in which stuff can be added, and said stuff won't be included in commits. That way, things can be transfered between branches with ease
+this is a folder in which stuff can be added, without it being tracked. that allows for easy transferal between branches
